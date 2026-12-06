@@ -38,7 +38,7 @@ Try this bot directly on Telegram:
 Set the following environment variables in your hosting provider (e.g., Render, Railway, Vercel):
 
 ```bash
-BOT_TOKEN=9121649621:AAHe8-48LVgoO1nfVU-egVEk6sXyG6hrH7I
+BOT_TOKEN=your_bot_token_here
 WEBHOOK_URL=https://your-app-domain.com  # Optional: Only for Webhook mode
 PORT=5000                                # Optional: Default is 5000
 ```
